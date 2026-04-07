@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q1",
+    "category": "overview",
+    "question": "What was the Apollo 11 mission and what did it achieve?",
+    "ground_truth": "Apollo 11 was the first spaceflight that landed humans on the Moon. Launched on July 16, 1969, astronauts Neil Armstrong and Buzz Aldrin landed the Lunar Module Eagle on the Moon's surface on July 20, 1969, while Michael Collins orbited above in the Command Module Columbia. Armstrong became the first human to walk on the Moon."
+  },
+  {
+    "id": "q2",
+    "category": "emergency",
+    "question": "What went wrong during the Apollo 13 mission?",
+    "ground_truth": "On April 13, 1970, an oxygen tank in the Service Module exploded approximately 56 hours into the mission, crippling the spacecraft. The crew — Jim Lovell, Jack Swigert, and Fred Haise — had to abort the lunar landing and used the Lunar Module as a lifeboat to survive the return trip to Earth. The crew splashed down safely on April 17, 1970."
+  },
+  {
+    "id": "q3",
+    "category": "disaster_analysis",
+    "question": "What caused the Space Shuttle Challenger disaster?",
+    "ground_truth": "The Challenger disaster on January 28, 1986 was caused by the failure of an O-ring seal in the right solid rocket booster. Unusually cold temperatures on the morning of the launch caused the O-ring to lose its flexibility, allowing hot combustion gases to escape and breach the external fuel tank. The shuttle broke apart 73 seconds after launch, killing all seven crew members."
+  },
+  {
+    "id": "q4",
+    "category": "crew",
+    "question": "Who were the crew members of Apollo 11 and what were their roles?",
+    "ground_truth": "The Apollo 11 crew consisted of Commander Neil Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Buzz Aldrin. Armstrong and Aldrin descended to the lunar surface in the Lunar Module Eagle while Collins remained in lunar orbit aboard the Command Module Columbia."
+  },
+  {
+    "id": "q5",
+    "category": "technical",
+    "question": "How did the Apollo 13 crew manage their power and water supply after the accident?",
+    "ground_truth": "After the explosion, the crew shut down the Command Module to conserve its battery power for re-entry and moved into the Lunar Module, which served as a lifeboat. They drastically reduced power consumption and water usage. The LM's systems were not designed to support three crew members for the duration of the return trip, requiring careful rationing and creative engineering solutions from Mission Control."
+  },
+  {
+    "id": "q6",
+    "category": "timeline",
+    "question": "What was the sequence of events during the Apollo 11 lunar landing?",
+    "ground_truth": "On July 20, 1969, Armstrong and Aldrin separated the Lunar Module Eagle from the Command Module and began powered descent to the Moon's surface. Armstrong took manual control to avoid a boulder-filled crater, landing with roughly 25 seconds of fuel remaining. He reported 'The Eagle has landed' at 20:17 UTC. Armstrong stepped onto the surface at 02:56 UTC on July 21, followed by Aldrin about 20 minutes later. They spent approximately 2.5 hours outside the spacecraft."
+  },
+  {
+    "id": "q7",
+    "category": "technical",
+    "question": "What role did the flight plan play in the Apollo 11 mission?",
+    "ground_truth": "The Apollo 11 flight plan was a detailed, minute-by-minute timeline covering every phase of the mission from launch through splashdown. It included procedures for trans-lunar injection, lunar orbit insertion, lunar module separation and descent, surface EVA activities, ascent and rendezvous, trans-Earth injection, and re-entry. The plan also contained contingency procedures for various abort scenarios."
+  },
+  {
+    "id": "q8",
+    "category": "disaster_analysis",
+    "question": "What recommendations came from the investigation of the Challenger disaster?",
+    "ground_truth": "The Rogers Commission recommended redesigning the solid rocket booster joints, establishing an independent safety oversight office at NASA, improving communication channels so engineers could raise safety concerns to management, reviewing the astronaut escape systems, and reforming NASA's decision-making process regarding launch criteria. The report criticized NASA's organizational culture for suppressing safety warnings."
+  }
+]

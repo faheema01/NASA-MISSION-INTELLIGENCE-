@@ -1,0 +1,9 @@
+openai
+chromadb
+streamlit
+langchain-openai
+ragas
+nest_asyncio
+pandas
+pytest
+ 

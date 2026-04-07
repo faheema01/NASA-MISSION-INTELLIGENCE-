@@ -1,0 +1,16 @@
+2026-04-07 23:09:08,974 - INFO - Initializing ChromaDB Embedding Pipeline...
+2026-04-07 23:09:11,591 - INFO - Initialized pipeline — collection 'nasa_space_missions_text' has 0 documents
+2026-04-07 23:09:11,591 - INFO - error: No documents in collection
+2026-04-07 23:09:30,047 - INFO - Initializing ChromaDB Embedding Pipeline...
+2026-04-07 23:09:30,182 - INFO - Initialized pipeline — collection 'nasa_space_missions_text' has 0 documents
+2026-04-07 23:09:30,182 - INFO - Starting processing with update mode: skip
+2026-04-07 23:09:30,182 - INFO - Total text files to process: 0
+2026-04-07 23:09:30,182 - INFO - ============================================================
+2026-04-07 23:09:30,182 - INFO - PROCESSING COMPLETE
+2026-04-07 23:09:30,182 - INFO - ============================================================
+2026-04-07 23:09:30,182 - INFO - Files processed: 0
+2026-04-07 23:09:30,182 - INFO - Total chunks: 0
+2026-04-07 23:09:30,182 - INFO - Added: 0  Updated: 0  Skipped: 0  Errors: 0
+2026-04-07 23:09:30,182 - INFO - Time: 0.00s
+2026-04-07 23:09:30,182 - INFO - Collection total: 0 documents
+2026-04-07 23:09:30,182 - INFO - Pipeline completed successfully!

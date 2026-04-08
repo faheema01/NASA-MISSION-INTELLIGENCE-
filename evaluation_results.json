@@ -1,0 +1,134 @@
+{
+  "per_question": [
+    {
+      "id": "q1",
+      "question": "What was the Apollo 11 mission and what did it achieve?",
+      "answer": "The Apollo 11 mission was the first lunar landing mission of the Apollo Program. Its purpose was to land men on the lunar surface and return them safely to Earth. The mission achieved the national objective of landing men on the moon and returning them safely to Earth before the end of the decade. The crew consisted of Neil A. Armstrong, Michael Collins, and Edwin E. Aldrin, Jr.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.7996203812830384,
+        "bleu_score": 0.13912311644176564,
+        "rouge_score": 0.25599999999999995,
+        "context_precision": -1.0
+      },
+      "category": "overview"
+    },
+    {
+      "id": "q2",
+      "question": "What went wrong during the Apollo 13 mission?",
+      "answer": "I'm sorry, but the provided context does not contain information about what went wrong during the Apollo 13 mission.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.0,
+        "bleu_score": 0.024639500597642125,
+        "rouge_score": 0.075,
+        "context_precision": -1.0
+      },
+      "category": "emergency"
+    },
+    {
+      "id": "q3",
+      "question": "What caused the Space Shuttle Challenger disaster?",
+      "answer": "Based on the provided context, the Space Shuttle Challenger disaster was caused by the explosion of the shuttle approximately 1 minute and a half after launch from the Kennedy Space Center. The significant buildup of ice on the shuttle's heat protection tiles posed a potential hazard that could have broken off at liftoff and damaged the shuttle's heat protection system.",
+      "scores": {
+        "faithfulness": 0.75,
+        "response_relevancy": 0.9488234112596476,
+        "bleu_score": 0.12692707541575554,
+        "rouge_score": 0.2362204724409449,
+        "context_precision": -1.0
+      },
+      "category": "disaster_analysis"
+    },
+    {
+      "id": "q4",
+      "question": "Who were the crew members of Apollo 11 and what were their roles?",
+      "answer": "The crew members of Apollo 11 were Neil A. Armstrong, Commander; Michael Collins, Command Module Pilot; and Edwin E. Aldrin, Jr., Lunar Module Pilot. Armstrong was the Commander, Collins was the Command Module Pilot, and Aldrin was the Lunar Module Pilot.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.9321175541714711,
+        "bleu_score": 0.029600947829963392,
+        "rouge_score": 0.42352941176470593,
+        "context_precision": -1.0
+      },
+      "category": "crew"
+    },
+    {
+      "id": "q5",
+      "question": "How did the Apollo 13 crew manage their power and water supply after the accident?",
+      "answer": "After the burn, the Apollo 13 crew powered down to 17 amps to conserve power. This minimum power down allowed them to have enough water to last up to 155 hours. Additionally, they had water from the portable life support systems. The water use rate at 17 amp power usage was 2.68 pounds per hour.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.7662743815881864,
+        "bleu_score": 0.09375572291917324,
+        "rouge_score": 0.21311475409836064,
+        "context_precision": -1.0
+      },
+      "category": "technical"
+    },
+    {
+      "id": "q6",
+      "question": "What was the sequence of events during the Apollo 11 lunar landing?",
+      "answer": "The sequence of events during the Apollo 11 lunar landing included deploying packages, collecting lunar material samples, and taking surface photographs. Two experiments were part of the early Apollo scientific experiment package developed for deployment on the lunar surface. The specific sequence of events and the flight plan of the Apollo 11 mission can be found in table 3-I and figure 3-1, respectively.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.4899163478750587,
+        "bleu_score": 0.026784254608782868,
+        "rouge_score": 0.12328767123287672,
+        "context_precision": -1.0
+      },
+      "category": "timeline"
+    },
+    {
+      "id": "q7",
+      "question": "What role did the flight plan play in the Apollo 11 mission?",
+      "answer": "The flight plan for the Apollo 11 mission outlined trajectory parameters for the July 16, 1969 launch, including a 72\u00b0 launch azimuth. It was crucial in ensuring that the spacecraft followed the planned trajectory and met the test objectives defined in the Mission Requirements for the G Type Mission Lunar Landing. The Flight Plan was under the configuration control of the Crew Procedures Control Board (CPCB) to ensure that the mission proceeded as intended.",
+      "scores": {
+        "faithfulness": 0.6666666666666666,
+        "response_relevancy": 0.7243747161894764,
+        "bleu_score": 0.05856458233275369,
+        "rouge_score": 0.18045112781954886,
+        "context_precision": -1.0
+      },
+      "category": "technical"
+    },
+    {
+      "id": "q8",
+      "question": "What recommendations came from the investigation of the Challenger disaster?",
+      "answer": "I'm sorry, but the context provided does not contain information about specific recommendations that came from the investigation of the Challenger disaster.",
+      "scores": {
+        "faithfulness": 1.0,
+        "response_relevancy": 0.0,
+        "bleu_score": 0.02224972978585352,
+        "rouge_score": 0.10256410256410256,
+        "context_precision": -1.0
+      },
+      "category": "disaster_analysis"
+    }
+  ],
+  "aggregate": {
+    "faithfulness": {
+      "mean": 0.9270833333333334,
+      "min": 0.6666666666666666,
+      "max": 1.0,
+      "count": 8
+    },
+    "response_relevancy": {
+      "mean": 0.5826408490458599,
+      "min": 0.0,
+      "max": 0.9488234112596476,
+      "count": 8
+    },
+    "bleu_score": {
+      "mean": 0.06520561624146125,
+      "min": 0.02224972978585352,
+      "max": 0.13912311644176564,
+      "count": 8
+    },
+    "rouge_score": {
+      "mean": 0.20127094249006744,
+      "min": 0.075,
+      "max": 0.42352941176470593,
+      "count": 8
+    }
+  }
+}

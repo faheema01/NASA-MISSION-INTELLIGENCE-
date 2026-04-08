@@ -36,9 +36,15 @@ def build_retrieve_fn(collection, n_results: int = 3):
 
     def _retrieve(query: str) -> Tuple[List[str], List[Dict]]:
         results = rag_client.retrieve_documents(collection, query, n_results=n_results)
-        if results and results.get("documents"):
-            return results["documents"][0], results["metadatas"][0]
-        return [], []
+        if results and results.get("documents") and results["documents"][0]:
+            docs = results["documents"][0]
+            metas = results["metadatas"][0] if results.get("metadatas") else [{}] * len(docs)
+            # Filter out any empty strings
+            filtered = [(d, m) for d, m in zip(docs, metas) if d and d.strip()]
+            if filtered:
+                return [d for d, m in filtered], [m for d, m in filtered]
+        # Return a placeholder so evaluation doesn't crash
+        return ["No relevant documents found."], [{}]
 
     return _retrieve
 
@@ -77,8 +83,12 @@ def print_report(results: Dict):
         else:
             for metric, value in scores.items():
                 if isinstance(value, (int, float)):
-                    bar = "█" * int(value * 20) + "░" * (20 - int(value * 20)) if value >= 0 else "  [failed]"
-                    label = "✅" if value >= 0.8 else ("⚠️" if value >= 0.6 else "❌")
+                    if value >= 0:
+                        bar = "█" * int(value * 20) + "░" * (20 - int(value * 20))
+                        label = "✅" if value >= 0.8 else ("⚠️" if value >= 0.6 else "❌")
+                    else:
+                        bar = "  [failed]"
+                        label = "⚠️"
                     print(f"  {label} {metric:25s} {value:6.3f}  {bar}")
 
     # Aggregate
@@ -163,7 +173,6 @@ def main():
     print_report(results)
 
     if args.output:
-        # Strip contexts from output to keep file size manageable
         output_data = {
             "per_question": [
                 {k: v for k, v in entry.items() if k != "contexts"}

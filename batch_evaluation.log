@@ -1,0 +1,560 @@
+2026-04-08 10:39:31,553 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:39:31,553 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:39:31,553 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 10:39:31,625 - INFO - Starting batch evaluation...
+2026-04-08 10:39:31,625 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 10:39:31,625 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 10:39:31,625 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 10:39:31,625 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 10:39:31,625 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 10:39:31,625 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 10:39:31,625 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 10:39:31,625 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 10:39:31,625 - INFO - Batch evaluation complete.
+2026-04-08 10:44:34,290 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:44:34,290 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:44:34,290 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 10:44:34,369 - INFO - Starting batch evaluation...
+2026-04-08 10:44:34,369 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 10:44:34,946 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:34,951 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 10:44:35,128 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:35,130 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 10:44:35,297 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:35,298 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 10:44:35,454 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:35,456 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 10:44:35,631 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:35,633 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 10:44:35,813 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:35,814 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 10:44:36,030 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:36,031 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 10:44:36,200 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:44:36,202 - INFO - Batch evaluation complete.
+2026-04-08 10:47:40,404 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:47:40,404 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:47:40,404 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 10:47:40,496 - INFO - Starting batch evaluation...
+2026-04-08 10:47:40,497 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 10:47:40,813 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:40,815 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 10:47:41,023 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,025 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 10:47:41,192 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,194 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 10:47:41,373 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,374 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 10:47:41,603 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,604 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 10:47:41,788 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,789 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 10:47:41,961 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:41,961 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 10:47:42,122 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 401 Unauthorized"
+2026-04-08 10:47:42,123 - INFO - Batch evaluation complete.
+2026-04-08 10:52:10,068 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:52:10,068 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 10:52:10,068 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 10:52:10,168 - INFO - Starting batch evaluation...
+2026-04-08 10:52:10,169 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 10:52:11,287 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:11,288 - INFO - Retrying request to /embeddings in 0.445974 seconds
+2026-04-08 10:52:12,562 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:12,563 - INFO - Retrying request to /embeddings in 0.896222 seconds
+2026-04-08 10:52:13,553 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:13,556 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 10:52:13,741 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:13,742 - INFO - Retrying request to /embeddings in 0.393395 seconds
+2026-04-08 10:52:14,253 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:14,255 - INFO - Retrying request to /embeddings in 0.752722 seconds
+2026-04-08 10:52:15,129 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:15,131 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 10:52:15,311 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:15,312 - INFO - Retrying request to /embeddings in 0.379783 seconds
+2026-04-08 10:52:15,792 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:15,793 - INFO - Retrying request to /embeddings in 0.865240 seconds
+2026-04-08 10:52:16,783 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:16,784 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 10:52:16,963 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:16,964 - INFO - Retrying request to /embeddings in 0.414394 seconds
+2026-04-08 10:52:17,498 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:17,499 - INFO - Retrying request to /embeddings in 0.885613 seconds
+2026-04-08 10:52:18,493 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:18,494 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 10:52:18,674 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:18,675 - INFO - Retrying request to /embeddings in 0.483204 seconds
+2026-04-08 10:52:19,263 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:19,264 - INFO - Retrying request to /embeddings in 0.855223 seconds
+2026-04-08 10:52:20,233 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:20,235 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 10:52:20,464 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:20,465 - INFO - Retrying request to /embeddings in 0.449665 seconds
+2026-04-08 10:52:21,028 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:21,029 - INFO - Retrying request to /embeddings in 0.905707 seconds
+2026-04-08 10:52:22,046 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:22,061 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 10:52:22,233 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:22,234 - INFO - Retrying request to /embeddings in 0.479407 seconds
+2026-04-08 10:52:22,819 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:22,821 - INFO - Retrying request to /embeddings in 0.837559 seconds
+2026-04-08 10:52:23,803 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:23,804 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 10:52:23,998 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:23,999 - INFO - Retrying request to /embeddings in 0.480241 seconds
+2026-04-08 10:52:24,572 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:24,573 - INFO - Retrying request to /embeddings in 0.805202 seconds
+2026-04-08 10:52:25,498 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2026-04-08 10:52:25,500 - INFO - Batch evaluation complete.
+2026-04-08 11:02:03,528 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:02:03,528 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:02:03,528 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 11:02:03,617 - INFO - Starting batch evaluation...
+2026-04-08 11:02:03,617 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 11:02:04,765 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:06,173 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:06,186 - INFO - [q1] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:06,186 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 11:02:06,495 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:08,342 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:08,345 - INFO - [q2] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:08,345 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 11:02:08,630 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:10,285 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:10,287 - INFO - [q3] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:10,287 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 11:02:11,187 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:11,910 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:11,913 - INFO - [q4] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:11,913 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 11:02:12,200 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:13,667 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:13,669 - INFO - [q5] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:13,670 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 11:02:13,934 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:15,613 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:15,615 - INFO - [q6] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:15,615 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 11:02:15,918 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:17,868 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:17,870 - INFO - [q7] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:17,871 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 11:02:18,187 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:02:19,812 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:02:19,815 - INFO - [q8] Scores: {'error': 'contexts must be a non-empty list of strings'}
+2026-04-08 11:02:19,815 - INFO - Batch evaluation complete.
+2026-04-08 11:06:53,300 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:06:53,301 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:06:53,301 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 11:06:53,373 - INFO - Starting batch evaluation...
+2026-04-08 11:06:53,373 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 11:06:53,832 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:06:54,966 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:06:58,765 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:07:00,973 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:07:02,745 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:07:05,114 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:07:05,591 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:07:05,869 - INFO - Using default tokenizer.
+2026-04-08 11:08:06,314 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:08:06,314 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:08:06,314 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 11:08:06,399 - INFO - Starting batch evaluation...
+2026-04-08 11:08:06,399 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 11:08:06,856 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:08,199 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:10,229 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:12,901 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:14,395 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:15,319 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:15,790 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:16,071 - INFO - Using default tokenizer.
+2026-04-08 11:08:16,907 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:08:16,907 - INFO - [q1] Scores: {'faithfulness': 0.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.02611819262007292, 'rouge_score': 0.07317073170731707, 'context_precision': -1.0}
+2026-04-08 11:08:16,908 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 11:08:17,159 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:20,683 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:20,711 - INFO - Retrying request to /chat/completions in 0.405937 seconds
+2026-04-08 11:08:22,108 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:24,872 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:26,126 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:26,908 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:27,354 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:27,622 - INFO - Using default tokenizer.
+2026-04-08 11:08:27,623 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:08:27,624 - INFO - [q2] Scores: {'faithfulness': 0.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.023340245115476214, 'rouge_score': 0.07058823529411766, 'context_precision': -1.0}
+2026-04-08 11:08:27,624 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 11:08:27,885 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:28,863 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:28,896 - INFO - Retrying request to /chat/completions in 0.496583 seconds
+2026-04-08 11:08:30,403 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:33,020 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:34,465 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:35,429 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:35,938 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:36,208 - INFO - Using default tokenizer.
+2026-04-08 11:08:36,209 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:08:36,209 - INFO - [q3] Scores: {'faithfulness': 0.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.035247856198478894, 'rouge_score': 0.08791208791208792, 'context_precision': -1.0}
+2026-04-08 11:08:36,209 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 11:08:36,476 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:37,366 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:37,399 - INFO - Retrying request to /chat/completions in 0.467886 seconds
+2026-04-08 11:08:39,334 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:41,161 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:42,589 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:43,360 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:43,918 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:44,183 - INFO - Using default tokenizer.
+2026-04-08 11:08:44,184 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:08:44,185 - INFO - [q4] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.016395955393726066, 'rouge_score': 0.0, 'context_precision': -1.0}
+2026-04-08 11:08:44,185 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 11:08:44,451 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:45,458 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:45,504 - INFO - Retrying request to /chat/completions in 0.394800 seconds
+2026-04-08 11:08:47,039 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:49,508 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:51,601 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:52,402 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:52,931 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:53,198 - INFO - Using default tokenizer.
+2026-04-08 11:08:53,201 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:08:53,201 - INFO - [q5] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.03255377601295743, 'rouge_score': 0.12121212121212123, 'context_precision': -1.0}
+2026-04-08 11:08:53,202 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 11:08:53,510 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:08:54,570 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:54,603 - INFO - Retrying request to /chat/completions in 0.413493 seconds
+2026-04-08 11:08:56,003 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:58,561 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:08:59,951 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:00,803 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:01,283 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:01,557 - INFO - Using default tokenizer.
+2026-04-08 11:09:01,559 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:09:01,560 - INFO - [q6] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.03168429634207702, 'rouge_score': 0.08, 'context_precision': -1.0}
+2026-04-08 11:09:01,560 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 11:09:01,831 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:02,761 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:02,808 - INFO - Retrying request to /chat/completions in 0.445843 seconds
+2026-04-08 11:09:04,606 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:07,445 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:09,010 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:10,018 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:10,490 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:10,802 - INFO - Using default tokenizer.
+2026-04-08 11:09:10,804 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:09:10,805 - INFO - [q7] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.04886496082151867, 'rouge_score': 0.11494252873563217, 'context_precision': -1.0}
+2026-04-08 11:09:10,805 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 11:09:11,066 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:12,091 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:12,124 - INFO - Retrying request to /chat/completions in 0.496615 seconds
+2026-04-08 11:09:13,834 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:15,662 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:17,200 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:09:17,996 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:18,485 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:09:18,778 - INFO - Using default tokenizer.
+2026-04-08 11:09:18,780 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:09:18,781 - INFO - [q8] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.02224972978585352, 'rouge_score': 0.10256410256410256, 'context_precision': -1.0}
+2026-04-08 11:09:18,782 - INFO - Batch evaluation complete.
+2026-04-08 11:12:44,299 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:12:44,300 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 11:12:44,300 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 11:12:44,400 - INFO - Starting batch evaluation...
+2026-04-08 11:12:44,400 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 11:12:44,868 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:12:45,897 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:48,455 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:51,323 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:52,755 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:53,620 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:12:54,075 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:12:54,340 - INFO - Using default tokenizer.
+2026-04-08 11:12:54,402 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:12:54,402 - INFO - [q1] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.04334264033674369, 'rouge_score': 0.10309278350515463, 'context_precision': -1.0}
+2026-04-08 11:12:54,402 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 11:12:54,661 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:12:55,593 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:55,628 - INFO - Retrying request to /chat/completions in 0.386898 seconds
+2026-04-08 11:12:57,262 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:12:59,821 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:01,152 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:01,911 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:02,577 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:02,858 - INFO - Using default tokenizer.
+2026-04-08 11:13:02,861 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:02,862 - INFO - [q2] Scores: {'faithfulness': 0.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.022573943092420102, 'rouge_score': 0.04705882352941176, 'context_precision': -1.0}
+2026-04-08 11:13:02,862 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 11:13:03,090 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:04,225 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:04,258 - INFO - Retrying request to /chat/completions in 0.409820 seconds
+2026-04-08 11:13:06,171 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:09,753 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:10,987 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:11,740 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:12,237 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:12,525 - INFO - Using default tokenizer.
+2026-04-08 11:13:12,527 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:12,528 - INFO - [q3] Scores: {'faithfulness': 0.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.035247856198478894, 'rouge_score': 0.08791208791208792, 'context_precision': -1.0}
+2026-04-08 11:13:12,529 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 11:13:12,802 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:13,546 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:13,578 - INFO - Retrying request to /chat/completions in 0.451023 seconds
+2026-04-08 11:13:14,978 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:18,049 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:19,409 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:20,244 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:20,729 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:21,002 - INFO - Using default tokenizer.
+2026-04-08 11:13:21,004 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:21,005 - INFO - [q4] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.050441569570715196, 'rouge_score': 0.12307692307692307, 'context_precision': -1.0}
+2026-04-08 11:13:21,005 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 11:13:21,272 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:22,398 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:22,429 - INFO - Retrying request to /chat/completions in 0.495114 seconds
+2026-04-08 11:13:24,192 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:27,889 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:29,425 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:30,283 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:30,932 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:31,228 - INFO - Using default tokenizer.
+2026-04-08 11:13:31,229 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:31,230 - INFO - [q5] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.03255377601295743, 'rouge_score': 0.12121212121212123, 'context_precision': -1.0}
+2026-04-08 11:13:31,230 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 11:13:31,689 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:33,006 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:33,037 - INFO - Retrying request to /chat/completions in 0.387959 seconds
+2026-04-08 11:13:34,565 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:37,843 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:39,451 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:40,378 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:40,849 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:41,124 - INFO - Using default tokenizer.
+2026-04-08 11:13:41,126 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:41,127 - INFO - [q6] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.030272532566104675, 'rouge_score': 0.08771929824561403, 'context_precision': -1.0}
+2026-04-08 11:13:41,127 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 11:13:41,396 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:42,423 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:42,455 - INFO - Retrying request to /chat/completions in 0.398285 seconds
+2026-04-08 11:13:44,161 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:45,641 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:47,233 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:47,980 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:48,389 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:48,669 - INFO - Using default tokenizer.
+2026-04-08 11:13:48,671 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:48,672 - INFO - [q7] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.04887995347568506, 'rouge_score': 0.11764705882352942, 'context_precision': -1.0}
+2026-04-08 11:13:48,672 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 11:13:48,953 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:50,271 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:50,308 - INFO - Retrying request to /chat/completions in 0.473782 seconds
+2026-04-08 11:13:51,841 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:55,427 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:56,685 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 11:13:57,458 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:57,955 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 11:13:58,227 - INFO - Using default tokenizer.
+2026-04-08 11:13:58,229 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 11:13:58,239 - INFO - [q8] Scores: {'faithfulness': 0.6666666666666666, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.011854149427022629, 'rouge_score': 0.09302325581395349, 'context_precision': -1.0}
+2026-04-08 11:13:58,240 - INFO - Batch evaluation complete.
+2026-04-08 12:07:08,869 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 12:07:08,869 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 12:07:08,869 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 12:07:08,952 - INFO - Starting batch evaluation...
+2026-04-08 12:07:08,952 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 12:07:09,476 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:11,568 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:14,845 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:18,017 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:19,474 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:21,194 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:21,700 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:21,978 - INFO - Using default tokenizer.
+2026-04-08 12:07:22,044 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:07:22,044 - INFO - [q1] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.7996203812830384), 'bleu_score': 0.13912311644176564, 'rouge_score': 0.28571428571428575, 'context_precision': -1.0}
+2026-04-08 12:07:22,044 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 12:07:22,422 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:23,548 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:23,580 - INFO - Retrying request to /chat/completions in 0.492062 seconds
+2026-04-08 12:07:25,186 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:27,748 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:29,134 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:29,949 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:30,410 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:30,685 - INFO - Using default tokenizer.
+2026-04-08 12:07:30,687 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:07:30,688 - INFO - [q2] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.0246751896063624, 'rouge_score': 0.07317073170731708, 'context_precision': -1.0}
+2026-04-08 12:07:30,688 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 12:07:31,001 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:32,053 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:32,098 - INFO - Retrying request to /chat/completions in 0.458678 seconds
+2026-04-08 12:07:33,880 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:36,716 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:38,127 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:38,916 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:39,624 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:39,908 - INFO - Using default tokenizer.
+2026-04-08 12:07:39,909 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:07:39,910 - INFO - [q3] Scores: {'faithfulness': 0.5, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.0643716525407242, 'rouge_score': 0.10416666666666667, 'context_precision': -1.0}
+2026-04-08 12:07:39,910 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 12:07:40,149 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:41,221 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:41,252 - INFO - Retrying request to /chat/completions in 0.390815 seconds
+2026-04-08 12:07:43,191 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:48,719 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:50,364 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:51,160 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:51,577 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:51,860 - INFO - Using default tokenizer.
+2026-04-08 12:07:51,861 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:07:51,863 - INFO - [q4] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.9321524320616116), 'bleu_score': 0.029600947829963392, 'rouge_score': 0.4117647058823529, 'context_precision': -1.0}
+2026-04-08 12:07:51,863 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 12:07:52,120 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:07:53,081 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:53,120 - INFO - Retrying request to /chat/completions in 0.443047 seconds
+2026-04-08 12:07:54,906 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:07:56,758 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:00,048 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:00,839 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:01,568 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:01,840 - INFO - Using default tokenizer.
+2026-04-08 12:08:01,842 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:08:01,843 - INFO - [q5] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.0371407329638151, 'rouge_score': 0.15217391304347827, 'context_precision': -1.0}
+2026-04-08 12:08:01,843 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 12:08:02,093 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:03,690 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:03,722 - INFO - Retrying request to /chat/completions in 0.376835 seconds
+2026-04-08 12:08:06,455 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:12,698 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:14,199 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:15,057 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:15,541 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:15,815 - INFO - Using default tokenizer.
+2026-04-08 12:08:15,818 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:08:15,819 - INFO - [q6] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.46970050819480763), 'bleu_score': 0.026784254608782868, 'rouge_score': 0.1285714285714286, 'context_precision': -1.0}
+2026-04-08 12:08:15,819 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 12:08:16,050 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:17,580 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:17,617 - INFO - Retrying request to /chat/completions in 0.486051 seconds
+2026-04-08 12:08:20,045 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:24,959 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:26,319 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:27,165 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:27,564 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:27,843 - INFO - Using default tokenizer.
+2026-04-08 12:08:27,845 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:08:27,846 - INFO - [q7] Scores: {'faithfulness': 0.2, 'response_relevancy': np.float64(0.9999999999999997), 'bleu_score': 0.0606685819485045, 'rouge_score': 0.1791044776119403, 'context_precision': -1.0}
+2026-04-08 12:08:27,846 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 12:08:28,200 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:29,307 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:29,336 - INFO - Retrying request to /chat/completions in 0.448561 seconds
+2026-04-08 12:08:30,865 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:33,588 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:34,898 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 12:08:35,692 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:36,353 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 12:08:36,627 - INFO - Using default tokenizer.
+2026-04-08 12:08:36,629 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 12:08:36,645 - INFO - [q8] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.04065425428798724, 'rouge_score': 0.09302325581395349, 'context_precision': -1.0}
+2026-04-08 12:08:36,646 - INFO - Results saved to evaluation_results.json
+2026-04-08 12:08:36,646 - INFO - Batch evaluation complete.
+2026-04-08 14:25:57,405 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 14:25:57,406 - INFO - Loaded 8 test questions from test_questions.json
+2026-04-08 14:25:57,406 - INFO - Connecting to ChromaDB at ./chroma_db_openai / nasa_space_missions_text
+2026-04-08 14:25:57,510 - INFO - Starting batch evaluation...
+2026-04-08 14:25:57,510 - INFO - [q1] Evaluating: What was the Apollo 11 mission and what did it achieve?...
+2026-04-08 14:25:59,768 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:03,084 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:06,731 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:12,740 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:15,267 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:18,007 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:18,508 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:18,961 - INFO - Using default tokenizer.
+2026-04-08 14:26:19,040 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:26:19,040 - INFO - [q1] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.7996203812830384), 'bleu_score': 0.13912311644176564, 'rouge_score': 0.25599999999999995, 'context_precision': -1.0}
+2026-04-08 14:26:19,040 - INFO - [q2] Evaluating: What went wrong during the Apollo 13 mission?...
+2026-04-08 14:26:19,339 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:20,681 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:20,716 - INFO - Retrying request to /chat/completions in 0.453759 seconds
+2026-04-08 14:26:23,156 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:25,496 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:26,951 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:27,740 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:28,377 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:28,654 - INFO - Using default tokenizer.
+2026-04-08 14:26:28,656 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:26:28,657 - INFO - [q2] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.024639500597642125, 'rouge_score': 0.075, 'context_precision': -1.0}
+2026-04-08 14:26:28,657 - INFO - [q3] Evaluating: What caused the Space Shuttle Challenger disaster?...
+2026-04-08 14:26:28,919 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:30,258 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:30,307 - INFO - Retrying request to /chat/completions in 0.459397 seconds
+2026-04-08 14:26:33,190 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:38,307 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:40,394 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:41,330 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:41,764 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:42,033 - INFO - Using default tokenizer.
+2026-04-08 14:26:42,035 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:26:42,036 - INFO - [q3] Scores: {'faithfulness': 0.75, 'response_relevancy': np.float64(0.9488234112596476), 'bleu_score': 0.12692707541575554, 'rouge_score': 0.2362204724409449, 'context_precision': -1.0}
+2026-04-08 14:26:42,036 - INFO - [q4] Evaluating: Who were the crew members of Apollo 11 and what were their roles?...
+2026-04-08 14:26:42,287 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:43,634 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:43,663 - INFO - Retrying request to /chat/completions in 0.447092 seconds
+2026-04-08 14:26:45,769 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:49,164 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:51,534 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:52,316 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:52,814 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:53,084 - INFO - Using default tokenizer.
+2026-04-08 14:26:53,086 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:26:53,087 - INFO - [q4] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.9321175541714711), 'bleu_score': 0.029600947829963392, 'rouge_score': 0.42352941176470593, 'context_precision': -1.0}
+2026-04-08 14:26:53,087 - INFO - [q5] Evaluating: How did the Apollo 13 crew manage their power and water supply after the acciden...
+2026-04-08 14:26:53,326 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:26:57,153 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:26:57,197 - INFO - Retrying request to /chat/completions in 0.391380 seconds
+2026-04-08 14:26:59,346 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:03,559 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:05,088 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:05,855 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:06,305 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:06,575 - INFO - Using default tokenizer.
+2026-04-08 14:27:06,578 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:27:06,580 - INFO - [q5] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.7662743815881864), 'bleu_score': 0.09375572291917324, 'rouge_score': 0.21311475409836064, 'context_precision': -1.0}
+2026-04-08 14:27:06,580 - INFO - [q6] Evaluating: What was the sequence of events during the Apollo 11 lunar landing?...
+2026-04-08 14:27:06,831 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:08,116 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:08,150 - INFO - Retrying request to /chat/completions in 0.480285 seconds
+2026-04-08 14:27:10,975 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:16,499 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:17,927 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:18,704 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:19,197 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:19,477 - INFO - Using default tokenizer.
+2026-04-08 14:27:19,480 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:27:19,482 - INFO - [q6] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.4899163478750587), 'bleu_score': 0.026784254608782868, 'rouge_score': 0.12328767123287672, 'context_precision': -1.0}
+2026-04-08 14:27:19,482 - INFO - [q7] Evaluating: What role did the flight plan play in the Apollo 11 mission?...
+2026-04-08 14:27:19,752 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:21,410 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:21,455 - INFO - Retrying request to /chat/completions in 0.409221 seconds
+2026-04-08 14:27:24,113 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:29,606 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:31,064 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:31,861 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:32,377 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:32,682 - INFO - Using default tokenizer.
+2026-04-08 14:27:32,685 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:27:32,686 - INFO - [q7] Scores: {'faithfulness': 0.6666666666666666, 'response_relevancy': np.float64(0.7243747161894764), 'bleu_score': 0.05856458233275369, 'rouge_score': 0.18045112781954886, 'context_precision': -1.0}
+2026-04-08 14:27:32,686 - INFO - [q8] Evaluating: What recommendations came from the investigation of the Challenger disaster?...
+2026-04-08 14:27:33,698 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:34,927 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:34,959 - INFO - Retrying request to /chat/completions in 0.445509 seconds
+2026-04-08 14:27:37,709 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:39,742 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:41,454 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-08 14:27:42,230 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:42,680 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-04-08 14:27:42,953 - INFO - Using default tokenizer.
+2026-04-08 14:27:42,955 - WARNING - NonLLMContextPrecisionWithReference failed: reference_contexts is empty
+2026-04-08 14:27:42,957 - INFO - [q8] Scores: {'faithfulness': 1.0, 'response_relevancy': np.float64(0.0), 'bleu_score': 0.02224972978585352, 'rouge_score': 0.10256410256410256, 'context_precision': -1.0}
+2026-04-08 14:27:42,959 - INFO - Results saved to evaluation_results.json
+2026-04-08 14:27:42,959 - INFO - Batch evaluation complete.

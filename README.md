@@ -48,6 +48,7 @@ By completing this project, students will learn to:
 3. **Set up your OpenAI API key**:
    ```bash
    export OPENAI_API_KEY="your-api-key-here"
+   1807792335126677493504069cf915e2096b4.75616902
    ```
 
 ## 📚 Learning Path

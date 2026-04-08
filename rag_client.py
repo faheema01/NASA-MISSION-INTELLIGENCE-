@@ -46,13 +46,26 @@ def discover_chroma_backends() -> Dict[str, Dict[str, str]]:
     return backends
 
 
+from chromadb.utils.embedding_functions import OpenAIEmbeddingFunction
+import os
+
 def initialize_rag_system(chroma_dir: str, collection_name: str):
     """Initialize the RAG system with specified backend"""
     client = chromadb.PersistentClient(
         path=chroma_dir,
         settings=Settings(anonymized_telemetry=False)
     )
-    return client.get_collection(name=collection_name)
+
+    # Must use the SAME embedding function that was used to build the collection
+    embedding_function = OpenAIEmbeddingFunction(
+        api_key=os.environ.get("OPENAI_API_KEY", ""),
+        model_name="text-embedding-3-small"
+    )
+
+    return client.get_collection(
+        name=collection_name,
+        embedding_function=embedding_function
+    )
 
 
 def retrieve_documents(collection, query: str, n_results: int = 3,
